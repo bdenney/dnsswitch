@@ -1,0 +1,2 @@
+• Adds a link to the privacy policy.
+• Switch your DNS between Cloudflare's 1.1.1.1 (encrypted) and your network's default with one tap from Quick Settings.

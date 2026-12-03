@@ -1,0 +1,34 @@
+DNS Switch puts a single toggle in your Quick Settings: tap once to send your DNS lookups to Cloudflare's 1.1.1.1 resolver, encrypted, and tap again to go back to your network's default DNS.
+
+No root, no adb and no digging through settings menus. Just swipe down and tap.
+
+WHY SWITCH DNS?
+• Speed: 1.1.1.1 is one of the fastest public DNS resolvers in the world.
+• Privacy: lookups are sent with DNS-over-HTTPS, so your Wi-Fi network or carrier can't read or tamper with them.
+• Get around a bad network: skip DNS servers that are slow, broken, or blocking sites.
+• Easy to turn off: some networks, like captive portals, work-only sites, or local devices, need the network's own DNS. One tap puts it back.
+
+FEATURES
+• Quick Settings tile that shows whether DNS is on Cloudflare or your network's default
+• Encrypted DNS-over-HTTPS to 1.1.1.1, with automatic fallback to 1.0.0.1
+• Simple main screen with the same toggle and a one-tap "Add Quick Settings tile" button
+• Tiny app with no ads, no accounts, no analytics and no tracking
+• Works on Wi-Fi and mobile data
+
+HOW IT WORKS
+Android doesn't let regular apps change the system DNS directly, so DNS Switch uses Android's VPN feature to set up a small, on-device VPN that handles DNS only:
+• Only DNS lookups go through it. All your other traffic goes straight over your normal connection, and the app never sees it.
+• Lookups are forwarded to Cloudflare over HTTPS and the answers are passed straight back.
+• Nothing is logged or stored, and nothing is ever sent to us.
+
+The first time you turn it on, Android asks you to allow the VPN connection, and a key icon appears in the status bar while it's active. That's normal for any app that uses Android's VPN feature.
+
+TIPS
+• For best results, set Private DNS (Settings › Network & internet › Private DNS) to Automatic or Off, because a Private DNS hostname can override the app.
+• Android allows only one VPN at a time, so turning on DNS Switch disconnects any other VPN app, and the other way around.
+• Long-press the tile to open the app.
+
+PRIVACY
+DNS Switch collects no personal data. While it's on, your DNS lookups go to Cloudflare's public resolver, the same as if you set 1.1.1.1 yourself, and Cloudflare's 1.1.1.1 privacy commitment covers them. See the full privacy policy linked on this page.
+
+DNS Switch is an independent app and isn't affiliated with or endorsed by Cloudflare, Inc.

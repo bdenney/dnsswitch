@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DNS Switch</string>
+    <string name="tile_label">Cloudflare DNS</string>
+    <string name="tile_cloudflare">1.1.1.1</string>
+    <string name="tile_default">Network default</string>
+
+    <string name="status_cloudflare">DNS: one.one.one.one (Cloudflare, encrypted)</string>
+    <string name="status_default">DNS: network default</string>
+    <string name="switch_to_cloudflare">Use one.one.one.one</string>
+    <string name="switch_to_default">Use network default</string>
+    <string name="add_tile">Add Quick Settings tile</string>
+
+    <string name="about">When on, a local VPN catches only DNS lookups and sends them to Cloudflare over encrypted HTTPS. All other traffic uses your normal connection. Turning it off returns to your network\'s DNS.\n\nTip: leave Settings › Network › Private DNS on Automatic or Off. A specific Private DNS hostname overrides this app.</string>
+    <string name="privacy_policy">Privacy policy</string>
+</resources>
